@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "production": [
+    {
+      "dinoType": "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP",
+      "chanceToProduce": 1.0,
+      "produces": [
+        {
+          "intervalSeconds": 10.0,
+          "itemSelectMode": 0,
+          "items": [
+            {
+              "bpPath": "/ArkDescended/Items/Soul/Tier4energy/PrimalItemResource_CelestialEnergy.PrimalItemResource_CelestialEnergy",
+              "maxQuantityPerCycle": 0,
+              "maxQuantityInTerminal": 0,
+              "quantityPerDino": 1,
+
+              "alternateSelectMode": 0,
+              "alternateItemsChance": 0.0,
+              "alternateItems": [],
+
+              "consumesSelectMode": 1,
+              "consumesItemsChance": 1.0,
+              "consumesItems": [
+                {
+                  "bpPath": "/ArkDescended/Items/Soul/T4/PrimalItemResource_AbyssalDodoRexy.PrimalItemResource_AbyssalDodoRexy",
+                  "quantityPerItem": 1,
+                  "maxQuantityPerCycle": 0,
+                  "maxQuantityInTerminal": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
